@@ -10,6 +10,6 @@ Create, list, update and delete tasks.
 python -m venv venv
 venv\Scripts\activate
 pip install -r requirements.txt
-fastapi dev todo.py
+fastapi dev "file_name".py
 ```
 Then open http://127.0.0.1:8000/docs
